@@ -5,4 +5,3 @@ package Arithmatics is
    -- Function to multiply two integers
    function Mul(A : Integer; B : Integer) return Integer;
 end Arithmatics;
-

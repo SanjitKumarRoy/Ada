@@ -12,4 +12,3 @@ package body Arithmatics is
    end Mul;
 
 end Arithmatics;
-
